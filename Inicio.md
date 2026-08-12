@@ -4,8 +4,9 @@ Este proyecto se ha desarrollado gracias a la Beca Ícaro ofrecida por el grupo 
 
 <img width="1500" height="503" alt="image" src="https://github.com/user-attachments/assets/1db2d461-4258-48ad-8a8f-7131de6c0fc4" />
 
-
-# Objetivo principal
+# Alcance
+ 
+## Objetivo principal
 
 El objetivo principal de la web era la posibilidad de recopilar las investigaciones y asociarlas a cada investigador, utilizando la API de la plataforma ORCID. El principal problema que se presentó, fue la limitación que proporcionaba la capa gratuita de esta API, la cual, no permite hacer peticiones ilimitadas y presenta redundancias en los datos de las investigaciones. 
 
