@@ -22,6 +22,28 @@ En la parte superior aparece la pestaña descriptiva del "Grupo de Investigació
 
 2. Página de Noticias "News" 
 
-<img width="1391" height="331" alt="image" src="https://github.com/user-attachments/assets/d2ded089-cd82-4f94-9fd9-39204f160ba5" />
+- Barra de Navegación
 
-Podemos observar también la barra de navegación para ir a otras páginas de la web, y justo abajo tenemos el buscador de noticias. Los buscadores funcionan de forma muy parecida, por lo que voy a describir el funcionamiento general y luego lo detallaré en el 
+<img width="1091" height="231" alt="image" src="https://github.com/user-attachments/assets/d2ded089-cd82-4f94-9fd9-39204f160ba5" />
+
+Podemos observar también la barra de navegación para ir a otras páginas de la web, y justo abajo tenemos el buscador de noticias. Los buscadores funcionan de forma muy parecida, por lo que voy a describir el funcionamiento general y luego se detallará en el apartado de 'Diseño de Código'
+
+- Buscador 'News' 
+
+<img width="1366" height="565" alt="image" src="https://github.com/user-attachments/assets/d498ba49-3c87-4c5b-bfe4-51ead42ac50a" />
+
+Para explicar el funcionamiento del buscador, vamos a poner estas dos noticias de ejemplo. 
+
+Al comenzar la búsqueda por las primeras letras del resultado, vemos que nos aparecen varias sugerencias y con un subrayado amarillo en lo coincidente: 
+
+<img width="1346" height="226" alt="image" src="https://github.com/user-attachments/assets/391292a5-4076-4ed2-a014-c522817cee42" />
+
+Si queremos quitar la búsqueda completamente, podemos pulsar el icono de 'X' de la barra, o eliminar lo escrito. Luego al pulsar en el resultado, nos llevará justo a este: 
+
+<img width="923" height="404" alt="image" src="https://github.com/user-attachments/assets/e5d9c7f1-6d51-45ae-9e2a-8d75c3202639" />
+
+En caso de que haya varias páginas de noticias, vemos que aparecen varias páginas y podemos pulsar para avanzar en busca de más resultados:
+
+<img width="1451" height="703" alt="image" src="https://github.com/user-attachments/assets/50ce3466-cfb2-4921-a13f-c8a5686662b0" />
+
+Además, si la noticia no tiene ninguna imagen al publicarla, se adjunta una por defecto. 
