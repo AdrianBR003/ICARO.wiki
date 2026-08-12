@@ -10,7 +10,7 @@ En este modo sólo puedes visualizar los recursos genéricos, tales como cada un
 
 - Barra de Navegación
 
-<img width="905" height="226" alt="image" src="https://github.com/user-attachments/assets/6cc7bd8f-8b94-43d5-930f-824b1344d5bf" />
+<img width="405" height="100" alt="image" src="https://github.com/user-attachments/assets/6cc7bd8f-8b94-43d5-930f-824b1344d5bf" />
 
 Aparece varias pestañas donde podremos explorar el resto de páginas de la web. 
 
