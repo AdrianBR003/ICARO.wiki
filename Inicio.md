@@ -110,4 +110,4 @@ py generar_cert.py
 
 <img width="149" height="133" alt="image" src="https://github.com/user-attachments/assets/1d4897b6-5ceb-4683-a08e-383158c2dfce" />
 
-4. Con todo esto ya debería de funcionar. Lo siguiente para saber cómo funciona la web sería leer la página de "Manual de Usuario" 
+4. Con todo esto ya debería de funcionar. Lo siguiente para saber cómo funciona la web sería leer la página de Consulta el [Manual de Usuario](https://github.com/AdrianBR003/ICARO/wiki/Manual-de-Usuario) para más información. 
