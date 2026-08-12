@@ -2,7 +2,7 @@
 
 Este proyecto se ha desarrollado gracias a la Beca Ícaro ofrecida por el grupo de investigación **Tratamiento de Señales en Sistemas de Telecomunicación**. Consiste en el desarrollo de una web donde los investigadores pueden publicar sus investigaciones, modificarlas y editarlas desde la web. 
 
-<img width="1300" height="503" alt="image" src="https://github.com/user-attachments/assets/1db2d461-4258-48ad-8a8f-7131de6c0fc4" />
+<img width="1500" height="503" alt="image" src="https://github.com/user-attachments/assets/1db2d461-4258-48ad-8a8f-7131de6c0fc4" />
 
 
 # Objetivo principal
