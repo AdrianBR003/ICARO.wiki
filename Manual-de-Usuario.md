@@ -42,8 +42,37 @@ Si queremos quitar la búsqueda completamente, podemos pulsar el icono de 'X' de
 
 <img width="723" height="404" alt="image" src="https://github.com/user-attachments/assets/e5d9c7f1-6d51-45ae-9e2a-8d75c3202639" />
 
-En caso de que haya varias páginas de noticias, vemos que aparecen varias páginas y podemos pulsar para avanzar en busca de más resultados:
+En caso de que haya varias páginas de noticias, vemos que aparece una paginación y podemos pulsar para avanzar en busca de más resultados:
 
 <img width="551" height="303" alt="image" src="https://github.com/user-attachments/assets/50ce3466-cfb2-4921-a13f-c8a5686662b0" />
 
 Además, si la noticia no tiene ninguna imagen al publicarla, se adjunta una por defecto. 
+
+##  Página de Proyectos 'Projects'
+
+Esta página también cuenta con un buscador como el de 'News' por lo que voy a avanzar con el siguiente elemento de interés que son las tarjetas de 'Proyectos' 
+
+<img width="1279" height="639" alt="{C6B7794F-EEED-4776-931F-8A7528979770}" src="https://github.com/user-attachments/assets/96824615-b7ff-4127-983f-f5067c911509" />
+
+### Cards 'Proyectos' 
+
+Los proyectos recopilan las investigaciones. Se han desarrollado con la idea de funcionar como una carpeta y para ver su contenido simplemente tendríamos que hacer click en cualquier parte de la tarjeta: 
+
+* Tarjeta Proyecto Plegada 
+
+<img width="1218" height="245" alt="{06C0356F-7ACA-449B-89BB-E107B69F45AC}" src="https://github.com/user-attachments/assets/2ac2de12-55b6-4972-bbeb-32fb69ceb43e" />
+
+* Tarjeta Desplegada (con una investigación relacionada) 
+
+<img width="1195" height="272" alt="{800A12C7-1D35-4240-A00A-40139770908E}" src="https://github.com/user-attachments/assets/235aab78-2303-41ab-a691-ebb6e7d445a1" />
+
+
+Hay un detalle importante, y es que dependiendo de la **primera** etiqueta que tenga la investigación puesta, se pondrá en el despliegue de las investigaciones de la tarjeta del proyecto. Por ejemplo, si ponemos como etiqueta la investigación 'book' o 'journal'
+
+<img width="1200" height="545" alt="{8EC6C87B-005E-43C8-9D2C-6D0819833D01}" src="https://github.com/user-attachments/assets/e97b0432-edf3-45b4-956f-88542f8f85c0" />
+
+La pagina de 'Proyectos' también cuenta con un sistema de paginación, por lo que podemos pulsar en caso de que haya más resultados: 
+
+<img width="215" height="61" alt="{ED996834-D76F-4728-8BAF-CB3240D0A4F4}" src="https://github.com/user-attachments/assets/b86cbd55-4924-4226-9ffd-388012add067" />
+
+ 
