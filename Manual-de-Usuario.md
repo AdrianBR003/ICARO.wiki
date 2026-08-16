@@ -221,7 +221,13 @@ Para introducir las publicaciones, basta con pulsar 'Finalizar Importación'. Tr
 <img width="204" height="92" alt="{253E9C94-139B-4BC9-9CAA-B15DB41AF1E3}" src="https://github.com/user-attachments/assets/9e6bb338-53ab-42d4-a7b7-ab1bcb91bb32" />
 
 
+##  Página de Inicio 'Home'
 
+Esta pestaña no contiene ningún bloque modificable por ahora desde la web, aunque a futuro se podría implementar la modificación del cuadro de texto del grupo de investigación o la imagen, pero por ahora lo único implementado es el Carrousel de Investigaciones Recientes, el cual si no tiene ninguna noticia aparecerá como: 
+
+![alt text]({A9109D4E-52D5-48A7-B95A-E5C5871B02AE}.png)
+
+Podremos añadir las noticias en la página de 'News' al editar una noticia ya creada (vease en la página de 'News')
 
 
 
