@@ -44,6 +44,6 @@ Si queremos quitar la búsqueda completamente, podemos pulsar el icono de 'X' de
 
 En caso de que haya varias páginas de noticias, vemos que aparecen varias páginas y podemos pulsar para avanzar en busca de más resultados:
 
-<img width="751" height="303" alt="image" src="https://github.com/user-attachments/assets/50ce3466-cfb2-4921-a13f-c8a5686662b0" />
+<img width="551" height="303" alt="image" src="https://github.com/user-attachments/assets/50ce3466-cfb2-4921-a13f-c8a5686662b0" />
 
 Además, si la noticia no tiene ninguna imagen al publicarla, se adjunta una por defecto. 
