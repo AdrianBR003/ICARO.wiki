@@ -96,7 +96,9 @@ py generar_cert.py
 3. Para el panel de administrador es necesario crear un usuario y contraseña e insertarlo a través de Mongo-Express. Seguir los siguientes pasos: 
 
  3.1 Entrar en Mongo-Express y crear la database 'icaro' y luego dentro de esta 'users'. 
+
  3.2 En users, crear este usuario de ejemplo, cuyo usuario es 'admin' y contraseña hasheada 'admin123' 
+
  3.3 Para crearlo, darle a 'New Document' y copiar y pegar el siguiente contenido:
 
 ```
