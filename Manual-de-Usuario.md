@@ -75,4 +75,56 @@ La pagina de 'Proyectos' también cuenta con un sistema de paginación, por lo q
 
 <img width="215" height="61" alt="{ED996834-D76F-4728-8BAF-CB3240D0A4F4}" src="https://github.com/user-attachments/assets/b86cbd55-4924-4226-9ffd-388012add067" />
 
- 
+##  Página de Publicaciones 'Research'
+
+En esta pagina podemos ver las investigaciones importadas de ORCID, o las creadas por nosotros mismos (se detalla en la vista de ADMIN). 
+
+<img width="1250" height="805" alt="{18D06B15-ABFD-4940-BEC0-E16D4C33EA6C}" src="https://github.com/user-attachments/assets/616d17d6-8c2a-4c65-86fd-5ce7b0201991" />
+
+### Barra de búsqueda con filtros 
+
+<img width="1211" height="272" alt="{BF2AC2CE-967A-4EE9-92AC-5182DA2F01A2}" src="https://github.com/user-attachments/assets/2739c9f5-c459-4786-821c-551f634b00ab" />
+
+Esta barra de búsqueda funciona como las otras, con la excepción de que como habrá muchas publicaciones de varios tipos, es necesario añadir una capa extra de filtraje para poder clasificar más fácilmente las publicaciones. 
+
+Por ejemplo, si buscamos resultados con 'Rea' nos aparecen todas las publicaciones que lo contienen 
+
+<img width="1202" height="268" alt="{2AAC2218-4BE1-4E18-BC6C-0AFC4A450E34}" src="https://github.com/user-attachments/assets/78509ab1-76fd-4f5b-a46f-f232c8f9f359" />
+
+<img width="1106" height="860" alt="{DFB3320E-7CB0-4C8A-8DCF-479DF41B13E9}" src="https://github.com/user-attachments/assets/ceb07c7b-e12a-4dd5-b62f-126b36d54131" />
+
+Podemos apreciar como cada publicación tiene unas etiquetas al lado de la fecha. La primera corresponde al 'Proyecto Vinculado' y el segundo es la 'etiqueta' que lleva la publicación. 
+
+Si ahora filtramos por la etiqueta 'Book': 
+
+<img width="1109" height="430" alt="{4AA2B186-50E9-4734-B06F-2CF4620E02EF}" src="https://github.com/user-attachments/assets/052807a4-ffdb-4fae-865e-38608c2f571e" />
+
+Si filtramos por el proyecto 'Proyecto1Ejemplo':
+
+<img width="1130" height="585" alt="{ED48DECE-FB8E-4DBC-BCDC-A73E9B691BBE}" src="https://github.com/user-attachments/assets/c8f35f14-a2b8-4b26-a352-2866e902d361" />
+
+Y por ejemplo si queremos buscar por etiqueta y por Proyecto Vinculado:
+
+<img width="1119" height="416" alt="{B2B60F3C-7FCA-4E13-BFC1-8BB26029644C}" src="https://github.com/user-attachments/assets/ef52be94-b0a5-4806-8afc-526ce1d7fd6c" />
+
+Por ahora no está implementado que se puedan buscar varias etiquetas y proyectos a la vez para evitar aumentar la complejidad del código del buscador. Igualmente si se prevé que es una funcionalidad crucial se investigará como añadirla de forma eficiente. 
+
+Podemos observar también que, en cualquier buscador, cuando no encuentra un resultado nos aparece un gift personalizado indicándonos que ocurre con el resultado: 
+
+* No hay proyectos con los filtros actuales 
+
+<img width="1126" height="543" alt="{2B6A1D0F-B534-4AB7-AD0F-19E34DE63B2D}" src="https://github.com/user-attachments/assets/eb7ee810-e91c-458e-8f46-942791a926c4" />
+
+* No hay publicaciones 
+
+<img width="1093" height="545" alt="{AEC9775B-58C4-4C76-BE9F-380B6285D8F4}" src="https://github.com/user-attachments/assets/7bdef5aa-a9a9-42c0-871c-3c1d71902fbc" />
+
+
+
+
+
+
+
+
+
+
