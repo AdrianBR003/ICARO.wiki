@@ -136,6 +136,103 @@ Como en el resto de tarjetas con imagen asociada, en caso de que no se ponga nin
 <img width="392" height="158" alt="{418A8B8A-3335-4DF5-8AA8-99EB0CA3EB47}" src="https://github.com/user-attachments/assets/0e519a23-0204-49f0-ad45-4b8b00660532" />
 
 
+# Modo Administrador
+
+Este modo nos incluya algunos elementos que se encontraban ocultos y que nos permitirá algunas partes del contenido de la web. Voy a seguir la misma estructura que en el anterior modo, aunque antes voy a explicar como entrar en este modo 'administrador' 
+
+## Introducción Modo Administrador
+
+1. El primer paso es pulsar en el botón de 'Iniciar Sesión' en la esquina superior derecha
+
+<img width="245" height="130" alt="{53B90F46-FDC5-4C6A-A535-CE08F791C7B8}" src="https://github.com/user-attachments/assets/f704933a-ff70-41d9-83c2-1f4f9a238dbb" />
+
+2. Nos llevará a este portal de administración donde deberemos de insertar el usuario y contraseña guardados en la DB 
+
+<img width="445" height="501" alt="{FB72D7F0-7830-424D-B701-6CD7D1F0C595}" src="https://github.com/user-attachments/assets/607d01f1-0d2a-4b93-9375-2c9c061259a3" />
+
+Por defecto si hemos seguido los pasos de la introducción serán 'admin' y 'admin1234' y nos llevará al portal de administración
+
+## Portal de Administración
+
+<img width="1902" height="956" alt="{248CA566-DA22-45AE-AF54-7DB716C89CD8}" src="https://github.com/user-attachments/assets/7703824b-e0f1-4504-b74a-be7855a45dc8" />
+
+Este panel de administración cuenta con los siguientes elementos: 
+
+* En la columna izquierda tenemos la pestaña actual de 'Dashboard'. El otro panel de 'Importar' nos servirá para interactuar con la API de Orcid
+* En el Panel de Control tenemos varias pestañas. La pestaña 'Backend Status' nos informa del estado de la API y el consumo de memoria, además de que podemos pararlo y reiniciarlo por si ocurre algún fallo sin utilizar Docker
+* La pestaña justo debajo 'Metricas de Contenido' nos informa del número de investigadores, noticias y publicaciones. 
+* La pestaña de la derecha 'Live logs' nos muestra los logs en tiempo real del backend, podemos descargarlo si pulsamos en el botón de 'Guardar'. 
+* La pestaña inferior 'Auditoria de Cambios' registra todos los accesos al modo administrador. Se queda guardado en el backend, en concreto en: `/app/logs/audit/admin-audit.log`
+
+A continuación voy a detallar la pestaña de 'Importar (ORCID)' con la que interactuaremos con la API de ORCID para introducir investigaciones e investigadores. 
+
+### Importar (ORCID) 
+
+Esta fase de importar datos con la API de ORCID consta de 3 pasos: Buscar - Verificación Datos - Confirmar 
+
+* Paso 1 - Buscar 
+
+<img width="848" height="358" alt="{EEBA50C5-E167-4310-B1A0-50B07B9980A5}" src="https://github.com/user-attachments/assets/abefa6e5-58c9-4c45-a5b3-ca88635e36a4" />
+
+Aquí deberemos de buscar al investigador mediante su ID de ORCID. Vamos a poner uno de ejemplo para seguir con la guía. 
+
+- Extraemos el ID de ORCID: 0000-0002-3873-6078
+
+<img width="955" height="354" alt="{82693DBC-7A2B-4D89-9CAC-0CBEEFA44314}" src="https://github.com/user-attachments/assets/fa1a8239-3dee-41e2-aa2e-bfe5a82de919" />
+
+- Lo introducimos en el campo de búsqueda y nos devolverá los resultados de la API de ORCID (/summary)
+
+<img width="736" height="589" alt="{6D69F726-9B20-4142-AAB9-80399C26380D}" src="https://github.com/user-attachments/assets/80d6a2e7-8b96-43bc-9898-d34696db981a" />
+
+* Paso 2 - Verificar Datos
+
+ 
+<img width="1032" height="928" alt="{F750E5BB-4A10-449C-A61D-F37B0A6E9220}" src="https://github.com/user-attachments/assets/9fe4aa0c-6925-4c3b-83ce-2ada1102ef0b" />
+
+Podemos ver como nos muestra los campos del investigador (los que ha logrado introducir mediante la API). Aquí podemos modificarlo por si vemos alguno incorrecto, o añadir los campos vacíos
+
+Es importante destacar la siguiente opción que nos marca sobre las publicaciones: 
+
+<img width="914" height="268" alt="{8FD1DCB2-D4CB-4515-BA28-624E04C00087}" src="https://github.com/user-attachments/assets/0ccc904d-043c-4198-9d88-751ae2f56480" />
+
+Si marcamos esta opción, comenzará a comparar los títulos de cada publicación (work) con los ya contenidos en la base de datos. ¿Por qué se compara por el título y no por la ID? Básicamente porque la API de ORCID asocia una ID por cada work, pero esta ID cambia dependiendo de a quién le pertenezca el proyecto, por ello, una misma publicación puede tener ID diferentes en distintos investigadores, y quizás hay algún parámetro mejor para utilizarlo o alguna otra característica que se pueda aprovechar, pero para evitar demasiadas peticiones utilizando el path `/summary` y no aumentar la complejidad del código, se ha escogido esta opción, la cual compara los títulos y aquellos idénticos los identifica como se observará en el siguiente paso. 
+
+Por tanto, en caso de que queramos introducir las publicaciones de este investigador lo dejamos marcado, y en caso de que no lo desmarcamos. 
+
+En caso de que hayan muchas publicaciones es normal observar esta pestaña durante unos segundos o incluso unos pocos minutos 
+
+<img width="596" height="494" alt="{D0487552-D5D4-4D1B-801D-292A55FC172F}" src="https://github.com/user-attachments/assets/9581b732-d8f6-463b-a387-744b641071f6" />
+
+* Paso 3 - Confirmar Datos 
+
+<img width="1051" height="806" alt="{0D607F94-9E8A-4B8A-A2ED-88359FF7AF70}" src="https://github.com/user-attachments/assets/aa84bd21-444b-4197-a732-5e9ba9c74755" />
+
+Aquí podemos ver el perfil del investigador con la imagen por defecto (la podremos añadir en la pestaña de People) y lo más importante la parte de las publicaciones verificadas
+
+<img width="688" height="560" alt="{71A178A5-589A-430B-A637-0427EB38DE0E}" src="https://github.com/user-attachments/assets/754ddb63-5469-4da8-8f7d-e46987c262a0" />
+
+Podemos observar como ha encontrado una que es idéntica a la que tenemos en nuestra base de datos, por lo que la ha desmarcado y la señala como duplicado. Igualmente como puede ocurrir algún error, podemos marcar y desmarcar las publicaciones que se van a añadir manualmente. 
+
+Para introducir las publicaciones, basta con pulsar 'Finalizar Importación'. Tras esto, nos llevará a la pestaña del Panel de Administración y abajo a la izquierda podremos volver a la web o cerrar sesión: 
+
+<img width="204" height="92" alt="{253E9C94-139B-4BC9-9CAA-B15DB41AF1E3}" src="https://github.com/user-attachments/assets/9e6bb338-53ab-42d4-a7b7-ab1bcb91bb32" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
