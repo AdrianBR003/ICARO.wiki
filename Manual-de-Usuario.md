@@ -156,7 +156,10 @@ Por defecto si hemos seguido los pasos de la introducción serán 'admin' y 'adm
 
 <img width="1602" height="556" alt="{248CA566-DA22-45AE-AF54-7DB716C89CD8}" src="https://github.com/user-attachments/assets/7703824b-e0f1-4504-b74a-be7855a45dc8" />
 
-Este panel de administración cuenta con los siguientes elementos: 
+### Panel de Control
+
+
+Este panel de control cuenta con los siguientes elementos: 
 
 * En la columna izquierda tenemos la pestaña actual de 'Dashboard'. El otro panel de 'Importar' nos servirá para interactuar con la API de Orcid
 * En el Panel de Control tenemos varias pestañas. La pestaña 'Backend Status' nos informa del estado de la API y el consumo de memoria, además de que podemos pararlo y reiniciarlo por si ocurre algún fallo sin utilizar Docker
