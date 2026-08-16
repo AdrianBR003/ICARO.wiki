@@ -154,7 +154,7 @@ Por defecto si hemos seguido los pasos de la introducción serán 'admin' y 'adm
 
 ## Portal de Administración
 
-<img width="1902" height="956" alt="{248CA566-DA22-45AE-AF54-7DB716C89CD8}" src="https://github.com/user-attachments/assets/7703824b-e0f1-4504-b74a-be7855a45dc8" />
+<img width="1302" height="756" alt="{248CA566-DA22-45AE-AF54-7DB716C89CD8}" src="https://github.com/user-attachments/assets/7703824b-e0f1-4504-b74a-be7855a45dc8" />
 
 Este panel de administración cuenta con los siguientes elementos: 
 
