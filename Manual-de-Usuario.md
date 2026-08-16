@@ -40,7 +40,7 @@ Al comenzar la búsqueda por las primeras letras del resultado, vemos que nos ap
 
 Si queremos quitar la búsqueda completamente, podemos pulsar el icono de 'X' de la barra, o eliminar lo escrito. Luego al pulsar en el resultado, nos llevará justo a este: 
 
-<img width="923" height="404" alt="image" src="https://github.com/user-attachments/assets/e5d9c7f1-6d51-45ae-9e2a-8d75c3202639" />
+<img width="723" height="404" alt="image" src="https://github.com/user-attachments/assets/e5d9c7f1-6d51-45ae-9e2a-8d75c3202639" />
 
 En caso de que haya varias páginas de noticias, vemos que aparecen varias páginas y podemos pulsar para avanzar en busca de más resultados:
 
