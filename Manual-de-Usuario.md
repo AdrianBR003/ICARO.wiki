@@ -229,26 +229,127 @@ Esta pestaña no contiene ningún bloque modificable por ahora desde la web, aun
 
 Podremos añadir las noticias en la página de 'News' al editar una noticia ya creada (vease en la página de 'News')
 
+Además, podemos ver como ha cambiado el botón de "Iniciar Sesión" a "Ir al Panel (admin)" 
+
+![alt text]({E01E21EA-D2A7-4256-A890-40AB6D051EC3}.png)
 
 
+##  Página de Noticias 'News'
+
+![alt text]({AF7E28C1-408D-400F-A85D-6C03EFE6CA20}.png)
+
+Podemos ver como ahora nos aparece un nuevo botón de 'Añadir Noticia' y como por cada tarjeta aparece tanto un lápiz para editar la tarjeta, como una papelera para eliminar la tarjeta. Vamos a explicar cada uno de estos elementos, que en las siguientes tarjetas y pages serán muy similares: 
+
+* Añadir Noticia
+
+![alt text]({C3A69E1D-7ED1-4DC5-8507-B192825C7A65}.png)
+
+Vemos como nos aparecen varios campos, y algunos tienen el símbolo (*) lo cual significa que es obligatorio añadirlos. Algunos elementos incluye el campo de ID, el cual nos sirve para evitar duplicados, y en este caso podemos generarlo, ponerlo nosotros y por tanto, verificar si hay alguno existente. Se recomienda siempre darle a verificar para que pase la comprobación: 
+
+![alt text]({18A97847-7A2E-4878-9206-7FD1A59AB371}.png)
+
+Luego introducmos el resto de campos: 
+
+![alt text]({AD173B41-1A53-43EB-BF6C-0869BE7FA773}.png)
+
+Y por últimos en el campo de la imagen, nos dejará insertar una imagen desde nuestro equipo: 
+
+![alt text]({70D66B18-AD8B-4155-9A93-8B9DDB487B6C}.png)
+
+Por último pulsamos en 'Crear Noticia' y podremos ver como se ha creado correctamente: 
+
+![alt text]({233DD997-A831-4F7E-8075-0619D465FB17}.png)
+
+* Editar Noticia
+
+Ahora si queremos destacarla para que aparezca en el carrousel de la página de 'Home' deberemos de darle al botón de Editar (lápiz): 
+
+![alt text]({2638B79F-ABE3-4957-809E-95D88FF6C824}.png)
+
+Podremos ver como ahora no nos deja modifiar la ID, pero sí el resto de campos y como nos deja destacar la imagen en la chechbox: 
+
+![alt text]({252DFAA0-1358-4D3E-A3CD-A3E9CC983EEF}.png)
+
+Y así quedaría en el carrousel de 'Home': 
+
+![alt text]({EC920C08-461E-45BE-B778-60D4F76F0DEF}.png)
+
+##  Página de Proyectos 'Projects'
+
+En esta pestaña tenemos los mismos elementos: Añadir Proyecto, Editar Proyecto y Eliminar Proyecto. 
+
+* Añadir Proyecto
+
+![alt text]({84EA4E3C-0462-4094-9397-AD2DB23E00F3}.png)
+
+Insertando algunos campos:
+
+![alt text]({5A24ABF0-AAB5-4E89-AC81-5A0AC9C6299D}.png)
+
+Consideraciones a tener en cuenta: 
+
+1. Los participantes deben de separarse por comas para que salgan separados en la tarjeta: 
+
+Antonio Jesus, Andres Gómez, ... 
+
+2. El campo de 'Etiquetas' actualmente no está activo, por lo que por ahora podemos dejarlo vacío. 
+
+3. Se pueden añadir aquí los IDs de los trabajos relacionados, pero se recomienda hacerlo al revés, y relacionar en la siguiente pestaña de "Research" las publicaciones a los proyectos. 
+
+Quedaría así: 
+
+![alt text]({8A64150F-D738-4623-B1D2-43A2FBDBB978}.png)
+
+* Editar Proyecto
+
+![alt text]({9542C91A-42F4-404E-B0AA-4840F3B3D720}.png)
+
+* Eliminar Proyecto 
+
+![alt text]({1ECAAD77-6A2F-4701-8F37-BC60A9058C03}.png)
+
+Eliminar el proyecto no borrará las publicaciones asociadas. 
 
 
+##  Página de Publicaciones 'Research'
 
+* Añadir Publicación
 
+![alt text]({FC8A6E01-F1CD-483A-A77B-72FDC2AA8753}.png)
 
+Consideraciones a tener en cuenta: 
 
+1. Aquí las etiquetas sí funcionan, de hecho, estas etiquetas se pondrán en la parte de 'Tags' de los filtros. 
+2. Participantes funciona igual que en Proyectos 
+3. Al pulsar en Proyecto Vinculado nos aparecen los proyectos creados, por lo que es más fácil vincularlo desde aquí: 
 
+![alt text]({970CC5F8-E3C9-40A1-ACE8-1E8605B2B81E}.png)
 
+4. Estas publicaciones se añaden manualmente a partir de importar los datos desde ORCID 
 
+* Editar Publicación 
 
+![alt text]({13A5E524-FCF1-4B0C-8ED9-7FFA06E465AF}.png)
 
+* Eliminar Publicación 
 
+![alt text]({EC375B07-46BB-4EBC-8E23-B4312A685FF5}.png)
 
+##  Página de Personal 'People'
 
+![alt text]({5253F96F-B978-4D1F-AC39-0DF57068CC4B}.png)
 
+Podemos ver los mismos 3 elementos: Añadir, Editar y Eliminar 
 
+* Añadir Investigador 
 
+![alt text]({EA06F1EB-9E83-4BB3-9AD2-F93100056B1A}.png)
 
+* Editar Investigador 
 
+![alt text]({FA1FE34A-1EBD-44C8-9E7C-61F08C750C12}.png)
 
+* Eliminar Investigador 
+
+![alt text]({3192C3C1-010A-4CF1-9E86-7A271EE559E4}.png)
 
