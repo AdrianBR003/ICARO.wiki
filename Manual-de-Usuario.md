@@ -1,6 +1,6 @@
 # Introducción 
 
-Este manual se divide en dos bloques: "Modo Vista" y "Modo Administrador". Se recomienda leer ambos, pues son complementarios y el "Modo Vista" lo utilizaré para explicar la funcionalidad de cada parte genérica y luego el "Modo Administrador" servirá para explicar aquellas funcionalidades propias del administrador y cómo modifica las genéricas.
+Este manual se divide en dos bloques: "Modo Vista" y "Modo Administrador". Se recomienda leer ambos, pues son complementarios. El "Modo Vista" lo utilizaré para explicar la funcionalidad de cada parte genérica y luego el "Modo Administrador" servirá para explicar aquellas funcionalidades propias del administrador y cómo modifica las genéricas.
 
 # Modo Vista 
 
