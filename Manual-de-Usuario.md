@@ -119,6 +119,24 @@ Podemos observar también que, en cualquier buscador, cuando no encuentra un res
 
 <img width="1093" height="545" alt="{AEC9775B-58C4-4C76-BE9F-380B6285D8F4}" src="https://github.com/user-attachments/assets/7bdef5aa-a9a9-42c0-871c-3c1d71902fbc" />
 
+## Página de Personal "People"
+
+En esta pestaña aparece todo el personal del grupo de investigación. 
+
+<img width="976" height="456" alt="{CD4758EB-982E-468C-BED2-5BF8066E3A2C}" src="https://github.com/user-attachments/assets/4b714303-119a-4eef-b305-97e0fbd41de3" />
+
+Tenemos los mismos elementos que los vistos anteriormente, tanto la barra de navegación o búsqueda, las tarjetas de cada investigador y la paginación por si hay muchos resultados. 
+
+Como se observa en la tarjeta de Antonio, podemos ver que apenas hay datos, y es que se muestran aquellos campos que no estén vacíos (se detalla en la vista de admin). En caso de que tengamos todos los campos completos, nos quedaría: 
+
+<img width="301" height="225" alt="{AAA906FB-7451-432A-B4C0-0A2108DC00BD}" src="https://github.com/user-attachments/assets/b7fedc8a-f47a-41b6-97fd-5b1337af453c" />
+
+Como en el resto de tarjetas con imagen asociada, en caso de que no se ponga ninguna, aparecerá una por defecto: 
+
+<img width="392" height="158" alt="{418A8B8A-3335-4DF5-8AA8-99EB0CA3EB47}" src="https://github.com/user-attachments/assets/0e519a23-0204-49f0-ad45-4b8b00660532" />
+
+
+
 
 
 
